@@ -299,3 +299,13 @@ footer{border-top:1px solid var(--border);padding:24px 0 36px}
   .download,.vpn-downloads article>.secondary:only-of-type,.themes,.themes button[aria-pressed=true]{border:1px solid ButtonText}
   .download:before,article h2:before,article h3:before,dt:before{background-color:CanvasText}
 }
+
+/* 领航·浏览器与领航·外贸浏览器并排一行；标题行和卡片行分别对齐。窄屏时上下排列。 */
+.browser-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--gap,18px)}
+.browser-pair .downloads{grid-template-columns:minmax(0,1fr)}
+@supports (grid-template-rows:subgrid){
+  .browser-pair>section{display:grid;grid-row:span 2;grid-template-rows:subgrid}
+}
+@media(max-width:624px){
+  .browser-pair{grid-template-columns:minmax(0,1fr)}
+}
