@@ -9,7 +9,7 @@
   <script>
     try { if (localStorage.getItem('linghang.theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}
   </script>
-  <link rel="stylesheet" href="catalog.css?v=brand-groups-1">
+  <link rel="stylesheet" href="catalog.css?v=browser-note-1">
   <noscript><style>.themes{display:none}</style></noscript>
   <script src="theme.js" defer></script>
 </head>
@@ -77,7 +77,10 @@
     </section>
 
     <section id="trade-browsers" class="project-group other-projects" aria-labelledby="browser-title">
-      <header class="project-heading"><h2 id="browser-title">领航·外贸浏览器</h2></header>
+      <header class="project-heading">
+        <h2 id="browser-title">领航·外贸浏览器</h2>
+        <p class="browser-note">无广告，不收集用户隐私，无弹窗，不偷偷加载广告，不偷偷下载软件，卸载时干净无残留。</p>
+      </header>
       <div class="downloads other-downloads">
         <article id="linghang-browser">
         <p class="platform">Windows</p>
@@ -98,13 +101,14 @@
     </section>
 
     <section id="shop-browsers" class="project-group other-projects" aria-labelledby="shop-browser-title">
-      <header class="project-heading"><h2 id="shop-browser-title">领航·电商专用浏览器</h2></header>
+      <header class="project-heading">
+        <h2 id="shop-browser-title">领航·电商专用浏览器</h2>
+        <p class="browser-note">（每个店铺一个数据目录、环境隔离、IP代理、时区和语言跟随 IP、WebRTC 防泄露、点选指纹、预设、数据目录、加密备份与导入等，隔离登录状态、Cookie等，每个店铺一个·数据目录。）</p>
+      </header>
       <div class="downloads other-downloads">
-        <article id="linghang-shop-browser">
-          <h3>领航·电商专用浏览器</h3>
-          <p>（以店铺为 环境隔离、IP代理、时区和语言跟随 IP、WebRTC 防泄露、点选指纹、预设、数据目录、加密备份与导入等，隔离登录状态、Cookie等，每个店铺一个·数据目录。）</p>
-          <button class="download" type="button" disabled>暂未开放下载</button>
-        </article>
+        <!-- 发布时将相应占位框替换为带真实下载链接的 article。 -->
+        <div class="download-slot" id="linghang-shop-browser" aria-hidden="true"></div>
+        <div class="download-slot" aria-hidden="true"></div>
       </div>
     </section>
 
