@@ -115,7 +115,7 @@ h1 span{position:relative;margin-right:.14em;color:var(--blue)}
 [data-theme=light] .metal-glow{display:none}
 
 /* One grid for every product. Card text and downloads are native HTML. */
-.downloads{
+.downloads,.browser-pair{
   --gap:18px;
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
@@ -225,7 +225,7 @@ dd{font-size:clamp(16px,1.29vw,19px);margin-top:8px;font-weight:600;overflow-wra
 footer{border-top:1px solid var(--border);padding:24px 0 36px}
 @media(max-width:1090px){
   :root{--page:91vw}
-  .downloads{--gap:14px}
+  .downloads,.browser-pair{--gap:14px}
   .download,.vpn-downloads article>.secondary:only-of-type{font-size:15px;padding-inline:12px}
   .download span{font-size:13px}
   article p:not(.platform){font-size:14px}
@@ -237,7 +237,7 @@ footer{border-top:1px solid var(--border);padding:24px 0 36px}
   .other-downloads .secondary{font-size:13px}
 }
 @media(max-width:960px){
-  .downloads{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .downloads,.browser-pair{grid-template-columns:repeat(2,minmax(0,1fr))}
   .downloads article{padding:18px}
 }
 @media(max-width:930px){
@@ -254,13 +254,13 @@ footer{border-top:1px solid var(--border);padding:24px 0 36px}
   h1{font-size:5.48vw;white-space:nowrap}
   .hero{grid-template-columns:68% 32%}
   .horizon{height:31%;background-size:max(760px,120%) 268%}
-  .downloads{--gap:12px}
+  .downloads,.browser-pair{--gap:12px}
   .downloads article{padding:17px}
   article h2,article h3{font-size:20px}
   .vpn-heading,.other-projects>header{margin-bottom:12px}
 }
 @media(max-width:624px){
-  .downloads{grid-template-columns:minmax(0,1fr)}
+  .downloads,.browser-pair{grid-template-columns:minmax(0,1fr)}
   .download,.vpn-downloads article>.secondary:only-of-type{font-size:16px;padding-inline:15px}
   .download span{font-size:14px}
 }
@@ -300,12 +300,19 @@ footer{border-top:1px solid var(--border);padding:24px 0 36px}
   .download:before,article h2:before,article h3:before,dt:before{background-color:CanvasText}
 }
 
-/* 领航·浏览器与领航·外贸浏览器并排一行；标题行和卡片行分别对齐。窄屏时上下排列。 */
-.browser-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--gap,18px)}
+/* 两个浏览器分区沿用下载区的列宽，标题、版本和下载操作逐行对齐。 */
+.browser-pair{row-gap:0}
+.browser-pair>section{min-width:0}
 .browser-pair .downloads{grid-template-columns:minmax(0,1fr)}
+.browser-pair article p:not(.platform){text-wrap:balance}
 @supports (grid-template-rows:subgrid){
-  .browser-pair>section{display:grid;grid-row:span 2;grid-template-rows:subgrid}
+  .browser-pair>section{display:grid;grid-row:span 7;grid-template-rows:subgrid}
+  .browser-pair .downloads{grid-row:span 6;grid-template-rows:subgrid}
 }
-@media(max-width:624px){
-  .browser-pair{grid-template-columns:minmax(0,1fr)}
+@media(min-width:625px){
+  .browser-pair .secondary{grid-row:6}
+}
+@media(max-width:375px), (min-width:625px) and (max-width:680px), (min-width:961px) and (max-width:1090px){
+  .browser-pair .portable{padding-inline:10px;gap:5px;font-size:14px}
+  .browser-pair .portable span{font-size:12px}
 }
