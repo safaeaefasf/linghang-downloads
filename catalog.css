@@ -75,8 +75,8 @@ a,button{-webkit-tap-highlight-color:transparent}
 
 main{position:relative;margin-top:calc(-1 * var(--hero))}
 .hero{display:grid;grid-template-columns:63% 37%;align-items:center;height:var(--hero);padding-bottom:calc(var(--hero) * .21)}
-h1{font-size:clamp(42px,4.92vw,73px);line-height:1.19;letter-spacing:-.04em;font-weight:800;-webkit-text-stroke:.013em}
-h1 span{position:relative;color:var(--blue)}
+h1{font-size:clamp(36px,4.92vw,71px);line-height:1.19;letter-spacing:-.04em;font-weight:800;-webkit-text-stroke:.013em}
+h1 span{position:relative;margin-right:.14em;color:var(--blue)}
 .swash{position:absolute;left:0;width:103%;height:.28em;bottom:-.19em;overflow:visible;fill:none;stroke:var(--accent);stroke-width:8.2;stroke-linecap:round;stroke-linejoin:round}
 
 .hero p{margin-top:1.18em;color:var(--muted);font-size:clamp(19px,1.55vw,24px);font-weight:500}
@@ -118,7 +118,7 @@ h1 span{position:relative;color:var(--blue)}
   grid-template-columns:repeat(3,minmax(0,1fr));
   gap:var(--gap);
 }
-.vpn-downloads{margin-top:-18px}
+.vpn-heading{margin:clamp(24px,2.6vw,40px) 0 18px}
 .downloads article{
   min-width:0;
   background:var(--sheet);
@@ -167,6 +167,10 @@ article h2:before,article h3:before{
 #lt811600-yupoo{--os:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6.2 18 2l1.2 4.2'/%3E%3Crect x='2.3' y='6.2' width='19.4' height='15.5' rx='2.8'/%3E%3Cpath d='M12 9.7v8m-3.5-3.4 3.5 3.5 3.5-3.5'/%3E%3C/svg%3E");--paint:#aa88fa}
 #lt811600-taobao{--os:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 7h16l1 12a2.5 2.5 0 0 1-2.5 2.4h-13A2.5 2.5 0 0 1 3 19zM8.4 10V6a3.6 3.6 0 0 1 7.2 0v4'/%3E%3C/svg%3E");--paint:#ff893a}
 #desktop-sidebar{--os:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='2' y='3.7' width='20' height='16.6' rx='2.7'/%3E%3Cpath d='M9.5 4v16m-4-12h.4m-.4 4h.4m-.4 4h.4'/%3E%3C/svg%3E");--paint:#20c19e}
+#linghang-shop-browser{
+  --paint:var(--windows);
+  --os:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round' stroke-linecap='round'%3E%3Cpath d='M2 9l2-6h16l2 6M2 9a2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0 2.5 2.5 0 0 0 5 0M8 3L7 9m5-6v6m4-6 1 6M4 12v8a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-8M10 21v-6h4v6'/%3E%3C/svg%3E");
+}
 article p{color:var(--muted);overflow-wrap:anywhere;text-wrap:pretty}
 article .platform{grid-row:2;margin-top:9px;font-size:14px;line-height:1.55}
 article p:not(.platform){grid-row:3;margin:9px 0 20px;font-size:15px;line-height:1.65}
@@ -200,6 +204,19 @@ article p:not(.platform){grid-row:3;margin:9px 0 20px;font-size:15px;line-height
 .download:before{content:"";width:1.2em;height:1.2em;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4'/%3E%3C/svg%3E") center/contain no-repeat}
 .download span{margin-left:auto;font-size:14px;letter-spacing:0;font-variant-numeric:tabular-nums;font-weight:520}
 .download:hover,.vpn-downloads article>.secondary:only-of-type:hover{background:var(--hover)}
+.download.portable{grid-row:5;margin-top:10px}
+.download.portable+.secondary{grid-row:6}
+#linghang-shop-browser p{grid-row:2/5;margin-top:9px;margin-bottom:10px;font-size:14px;line-height:1.65}
+#linghang-shop-browser button{
+  grid-row:5;
+  margin-top:10px;
+  font-family:inherit;
+  cursor:not-allowed;
+  background:var(--wash);
+  color:var(--muted);
+  justify-content:center;
+}
+#linghang-shop-browser button:before{display:none}
 .other-projects,.contact{margin-top:clamp(32px,3.45vw,52px)}
 .other-downloads>header{grid-column:1/-1;margin-top:clamp(22px,2.4vw,38px)}
 .project-heading h2,.contact h2{font-size:clamp(26px,2.22vw,35px);line-height:1.35;font-weight:760;letter-spacing:-.035em}
@@ -222,6 +239,12 @@ footer{border-top:1px solid var(--border);padding:24px 0 36px}
   .download span{font-size:13px}
   article p:not(.platform){font-size:14px}
 }
+@media(min-width:961px) and (max-width:1090px){
+  .other-downloads article h3{font-size:min(22px,2.06vw)}
+}
+@media(min-width:625px) and (max-width:655px), (min-width:961px) and (max-width:1020px){
+  .other-downloads .secondary{font-size:13px}
+}
 @media(max-width:960px){
   .downloads{grid-template-columns:repeat(2,minmax(0,1fr))}
   .downloads article{padding:18px}
@@ -237,14 +260,14 @@ footer{border-top:1px solid var(--border);padding:24px 0 36px}
   .top>a:last-child{font-size:14px;padding:.48em .7em}
   .themes{padding:2px}
   .themes button{width:30px}
-  h1{font-size:5.8vw;white-space:nowrap}
+  h1{font-size:5.48vw;white-space:nowrap}
   .hero{grid-template-columns:68% 32%}
   .hero p{font-size:17px}
   .horizon{height:31%;background-size:max(760px,120%) 268%}
   .downloads{--gap:12px}
   .downloads article{padding:17px}
   article h2,article h3{font-size:20px}
-  .other-projects>header{margin-bottom:12px}
+  .vpn-heading,.other-projects>header{margin-bottom:12px}
   .other-downloads>header{margin-top:26px}
 }
 @media(max-width:624px){
@@ -260,11 +283,10 @@ footer{border-top:1px solid var(--border);padding:24px 0 36px}
   .themes button{width:27px}
   .top>a:last-child{font-size:13px;padding:.39em .57em;border-radius:7px}
   .hero{grid-template-columns:72% 28%;padding-bottom:calc(var(--hero) * .22)}
-  h1{font-size:6.6vw}
+  h1{font-size:5.95vw}
   .hero p{font-size:15px}
   .art{--size:21vw;transform:translate(-4%,-4%)}
   .horizon{height:30%;background-size:680px 250%;background-position:center 88%}
-  .vpn-downloads{margin-top:-12px}
   .downloads article{border-radius:15px}
   article p:not(.platform){margin:6px 0 15px}
   article .platform{font-size:13px;margin-top:6px}
@@ -276,6 +298,8 @@ footer{border-top:1px solid var(--border);padding:24px 0 36px}
   footer{padding-block:20px 28px}
 }
 @media(max-width:375px){
+  .download.portable{gap:.35em;padding-inline:12px}
+  .download.portable span{font-size:13px}
   .brand{font-size:13px;max-width:9em}
   .top>a:last-child{font-size:12px;padding:.35em .42em}
   .themes button{width:25px}
