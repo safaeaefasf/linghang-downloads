@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="领航四款浏览器的对比与使用说明。">
+  <title>领航浏览器·对比与使用说明</title>
+  <link rel="icon" href="../assets/linghang.svg" type="image/svg+xml">
+  <script>
+    try { if (localStorage.getItem('linghang.theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}
+  </script>
+  <link rel="stylesheet" href="../catalog.css?v=browser-guide-1">
+  <noscript><style>.themes{display:none}</style></noscript>
+  <script src="../theme.js" defer></script>
+  <style>
+    main.guide{margin-top:0;padding-bottom:40px}
+    .guide-hero{padding:clamp(28px,4vw,56px) 0 8px}
+    .guide-hero h1{font-size:clamp(30px,3.6vw,52px);white-space:normal}
+    .guide-hero p{margin-top:10px;color:var(--muted);font-size:clamp(15px,1.25vw,17px);line-height:1.75;max-width:62em}
+    .guide-hero nav{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:18px;font-size:15px}
+    .guide-hero nav a,.guide a.inline{color:var(--blue)}
+    .guide-hero nav a:hover,.guide a.inline:hover{text-decoration:underline}
+    .guide section{margin-top:clamp(32px,3.45vw,52px)}
+    .guide h2{font-size:clamp(24px,2.1vw,32px);line-height:1.35;font-weight:760;letter-spacing:-.03em;margin-bottom:14px}
+    .guide h3{font-size:clamp(18px,1.45vw,21px);margin:22px 0 8px}
+    .guide p,.guide li{color:var(--muted);font-size:clamp(14px,1.2vw,16px);line-height:1.75}
+    .guide ol,.guide ul{margin:6px 0 0;padding-left:1.4em}
+    .guide li+li{margin-top:4px}
+    .guide strong{color:var(--ink)}
+    .guide code{font-family:Consolas,"Cascadia Mono",monospace;font-size:.92em;background:var(--wash);border:1px solid var(--border);border-radius:6px;padding:.05em .35em;color:var(--ink);overflow-wrap:anywhere}
+    .table-wrap{overflow-x:auto;background:var(--sheet);border:1px solid var(--border);border-radius:19px;box-shadow:var(--shadow)}
+    table{border-collapse:collapse;width:100%;min-width:860px;table-layout:fixed;font-size:clamp(13px,1.1vw,15px)}
+    thead th:first-child{width:16%}
+    th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--border);line-height:1.55}
+    tr:last-child>*{border-bottom:0}
+    thead th{color:var(--ink);font-size:clamp(14px,1.2vw,16px);font-weight:750;background:var(--wash)}
+    thead th small{display:block;color:var(--muted);font-weight:500;font-size:13px;margin-top:2px}
+    tbody th{color:var(--ink);font-weight:650}
+    td{color:var(--muted)}
+    .yes{color:var(--android);font-weight:700}
+    .no{color:var(--fine);opacity:.75}
+    .soon{color:var(--accent);font-weight:650}
+    .card{background:var(--sheet);border:1px solid var(--border);border-radius:19px;box-shadow:var(--shadow);padding:clamp(18px,1.9vw,28px)}
+    .cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .card h3{margin-top:0}
+    .note{border-left:3px solid var(--accent);padding:2px 0 2px 14px;margin-top:12px}
+    @media(max-width:760px){.cards{grid-template-columns:minmax(0,1fr)}}
+  </style>
+</head>
+<body>
+  <div class="sky" style="height:var(--bar)">
+    <header class="top"><a class="brand" href="../"><span>领航·软件·科技·<wbr>LingHang</span></a>
+      <div class="themes" role="group" aria-label="切换主题">
+        <button data-mode="light" title="浅色主题" aria-label="浅色主题" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.4"/><path d="M12 1.5V4m0 16v2.5M1.5 12H4m16 0h2.5M4.6 4.6l1.8 1.8m11.2 11.2 1.8 1.8m0-14.8-1.8 1.8M6.4 17.6l-1.8 1.8"/></svg></button>
+        <button data-mode="dark" title="深色主题" aria-label="深色主题" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.9 14.6A9.3 9.3 0 0 1 9.4 3.1 9.25 9.25 0 1 0 20.9 14.6Z"/></svg></button>
+      </div>
+      <a href="../">返回下载页</a></header>
+  </div>
+
+  <main class="guide">
+    <header class="guide-hero">
+      <h1>领航浏览器·对比与使用说明</h1>
+      <p>领航共有四款浏览器，分三个定位：日常上网用<strong>领航·浏览器</strong>；访问海外网站用<strong>领航·外贸浏览器</strong>；同时经营多个店铺用<strong>领航·电商多店铺浏览器</strong>（标准版和极速版）。四款都没有广告、没有弹窗、不收集用户隐私、不偷偷下载软件，卸载干净无残留，也没有云端后台。</p>
+      <nav aria-label="本页目录">
+        <a href="#compare">四款对比</a>
+        <a href="#install">安装与卸载</a>
+        <a href="#general">领航·浏览器 / 外贸浏览器</a>
+        <a href="#shop">电商多店铺浏览器</a>
+        <a href="#faq">常见问题</a>
+        <a href="#contact">联系客服</a>
+      </nav>
+    </header>
+
+    <section id="compare" aria-labelledby="compare-title">
+      <h2 id="compare-title">四款对比</h2>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col"></th>
+              <th scope="col">领航·浏览器<small>日常浏览器 · <span class="soon">另有绿色免安装版</span></small></th>
+              <th scope="col">领航·外贸浏览器<small>访问海外网站</small></th>
+              <th scope="col">领航·电商多店铺浏览器<small>多店铺经营</small></th>
+              <th scope="col">领航·电商多店铺浏览器·极速版<small>多店铺经营，更轻快</small></th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">内核</th><td>Firefox</td><td>Chromium</td><td>Chromium</td><td>Firefox</td></tr>
+            <tr><th scope="row">当前状态</th><td><span class="yes">已发布</span> 162.0</td><td><span class="yes">已发布</span> 159.0.8154.58</td><td><span class="soon">开发中</span></td><td><span class="soon">测试中，即将发布</span></td></tr>
+            <tr><th scope="row">系统</th><td>Windows 10 / 11，64 位</td><td>Windows 10 / 11，64 位</td><td>Windows 10 / 11，64 位</td><td>Windows 10 / 11，64 位</td></tr>
+            <tr><th scope="row">界面语言</th><td>默认简体中文，可切换英文</td><td>默认简体中文，可切换 80 多种语言</td><td>默认简体中文</td><td>默认简体中文，可切换英文</td></tr>
+            <tr><th scope="row">无广告、无弹窗、不收集隐私</th><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><th scope="row">云端后台</th><td>没有，数据只在本机</td><td>没有，数据只在本机</td><td>没有，账号和经营数据只在本机</td><td>没有，账号和经营数据只在本机</td></tr>
+            <tr><th scope="row">内置领航 VPN</th><td><span class="no">—</span></td><td><span class="soon">即将内置</span></td><td><span class="no">—</span>（每个店铺用自己的 IP）</td><td><span class="no">—</span>（每个店铺用自己的 IP）</td></tr>
+            <tr><th scope="row">多店铺环境隔离</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 每个店铺一个独立数据目录</td><td><span class="yes">✓</span> 每个店铺一个独立数据目录</td></tr>
+            <tr><th scope="row">各店铺独立登录状态、Cookie</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 切换店铺不用重新登录</td><td><span class="yes">✓</span> 切换店铺不用重新登录</td></tr>
+            <tr><th scope="row">每个店铺独立 IP</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 可选，不买 IP 也能用</td><td><span class="yes">✓</span> 可选，不买 IP 也能用</td></tr>
+            <tr><th scope="row">时区、语言跟随 IP</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><th scope="row">WebRTC 防泄露</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><th scope="row">点选指纹</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 平台、CPU 核数、屏幕分辨率</td><td><span class="yes">✓</span> 平台、CPU 核数、屏幕分辨率</td></tr>
+            <tr><th scope="row">批量导入代理</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
+            <tr><th scope="row">加密备份与导入</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 重装系统不用重新部署</td><td><span class="yes">✓</span> 重装系统不用重新部署</td></tr>
+            <tr><th scope="row">免安装版</th><td><span class="yes">✓ 有</span>：绿色免安装版 ZIP，解压即用，不写入系统，可放在 U 盘随身携带</td><td><span class="no">—</span> 只有安装版</td><td>发布时公布</td><td>发布时公布</td></tr>
+            <tr><th scope="row">自动更新</th><td colspan="4">不自动更新，也不会在后台联网下载程序。新版本发布在下载页，覆盖安装即可，书签、密码等数据保留。</td></tr>
+            <tr><th scope="row">与已安装的浏览器</th><td colspan="4">各自独立，可以和已安装的 Chrome、Edge、Firefox 同时使用，互不影响，也不共用数据。</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">怎么选：只是日常上网，选<strong>领航·浏览器</strong>；需要访问海外网站，选<strong>领航·外贸浏览器</strong>；要在一台电脑上同时登录多个店铺，选<strong>领航·电商多店铺浏览器</strong>，电脑配置一般或想要更轻快，选<strong>极速版</strong>。</p>
+    </section>
+
+    <section id="install" aria-labelledby="install-title">
+      <h2 id="install-title">安装与卸载</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>安装</h3>
+          <ol>
+            <li>在<a class="inline" href="../">下载页</a>下载对应浏览器的安装程序，双击运行，按提示安装。</li>
+            <li>安装程序暂未做数字签名。如果 Windows 提示"Windows 已保护你的电脑"，点<strong>更多信息</strong>，再点<strong>仍要运行</strong>。</li>
+            <li>安装完成后，桌面会出现中文名称的快捷方式。</li>
+          </ol>
+          <h3>绿色免安装版（领航·浏览器）</h3>
+          <p class="note">目前只有<strong>领航·浏览器</strong>提供绿色免安装版。下载页领航·浏览器卡片里的"绿色免安装版 ZIP"就是它。</p>
+          <p>下载后解压到任意文件夹（建议不要放在 C 盘），运行文件夹里的浏览器程序即可。不需要安装、不写入系统，可以放在 U 盘里随身携带；不用时直接删除整个文件夹。</p>
+        </div>
+        <div class="card">
+          <h3>更新</h3>
+          <p>下载新版本的安装程序，直接覆盖安装。书签、密码、浏览记录等数据都会保留。</p>
+          <h3>卸载</h3>
+          <p>在 Windows "设置 → 应用 → 已安装的应用"中找到对应浏览器，点卸载，程序文件会全部删除。书签、密码等个人数据默认保留在本机，方便以后重新安装时恢复；领航·外贸浏览器卸载时可以勾选同时删除浏览数据。绿色免安装版直接删除整个文件夹即可。</p>
+          <h3>校验文件</h3>
+          <p>每个版本的 SHA-256 校验值和源代码在下载页卡片下方的"版本说明"里，可用 <code>certutil -hashfile 文件名 SHA256</code> 核对。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="general" aria-labelledby="general-title">
+      <h2 id="general-title">领航·浏览器 / 领航·外贸浏览器</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>从其他浏览器搬数据</h3>
+          <p>首次使用时，可以把书签、密码、浏览记录从原来的浏览器导入：</p>
+          <ul>
+            <li>领航·浏览器：设置 → 常规 → 导入浏览器数据。</li>
+            <li>领航·外贸浏览器：菜单 → 书签和清单 → 导入书签和设置。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>切换界面语言</h3>
+          <ul>
+            <li>领航·浏览器：设置 → 常规 → 语言，可在简体中文和英文之间切换。</li>
+            <li>领航·外贸浏览器：设置 → 语言，可添加并切换到 80 多种语言。</li>
+          </ul>
+          <h3>内置领航 VPN</h3>
+          <p>领航·外贸浏览器即将内置领航 VPN：点浏览器右上角的领航图标，在弹出窗口里登录后一键连接。上线后会在下载页发布新版本。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="shop" aria-labelledby="shop-title">
+      <h2 id="shop-title">领航·电商多店铺浏览器</h2>
+      <p>标准版和极速版用法相同，都通过<strong>领航多店铺管理器</strong>管理店铺环境。每个环境就是一个独立的浏览器，登录状态、Cookie、浏览记录、保存的密码互不相通。</p>
+      <div class="cards" style="margin-top:16px">
+        <div class="card">
+          <h3>1. 新建店铺环境</h3>
+          <ol>
+            <li>打开领航多店铺管理器，点<strong>新建</strong>。</li>
+            <li>名称：随意填写，例如"店铺A美国"。以后可以随时重命名。</li>
+            <li>代理：填写这个店铺要用的 IP（HTTP 或 SOCKS5，可带账号密码）；<strong>不买 IP 就选"不使用代理"</strong>。</li>
+            <li>时区和语言：使用代理时勾选"自动跟随"，会按代理 IP 所在地自动设置。</li>
+            <li>指纹：选一个预设，或逐项点选平台、CPU 核数、屏幕分辨率。</li>
+            <li>保存后点<strong>启动</strong>，在打开的浏览器里登录店铺即可，下次启动仍是登录状态。</li>
+          </ol>
+        </div>
+        <div class="card">
+          <h3>2. 不买 IP 也能隔离店铺</h3>
+          <p>只有两三个店、卖不同商品的，代理选"不使用代理"即可：每个店铺照样是独立环境，保持各自的登录状态，切换店铺不用反复重新登录，指纹和 WebRTC 防泄露照样生效。</p>
+          <p class="note">不设代理时，几个店铺的出口 IP 相同（就是你自己的宽带 IP），时区和语言使用电脑本机设置或手动指定。对"一人一店"管得严的平台，建议每个店铺一个独立 IP。</p>
+        </div>
+        <div class="card">
+          <h3>3. 批量导入代理</h3>
+          <p>点<strong>批量导入代理</strong>，粘贴或从 .txt 文件读取，一行一个，每行自动建一个环境：</p>
+          <ul>
+            <li><code>IP:端口</code></li>
+            <li><code>IP:端口:账号:密码</code></li>
+            <li><code>账号:密码@IP:端口</code></li>
+            <li>前面可加 <code>http://</code> 或 <code>socks5://</code> 指定类型</li>
+            <li>指定名称：<code>店铺A美国|socks5://账号:密码@1.2.3.4:1080</code>，也可从 Excel 直接复制"名称、代理"两列</li>
+          </ul>
+          <p>导入前会显示预览：格式错误的行标红并说明原因，与已有环境重复的默认跳过，也可以勾选"导入前逐个测试代理"。</p>
+        </div>
+        <div class="card">
+          <h3>4. 获取 IP</h3>
+          <p>没有代理 IP 的，可以点管理器里的<strong>获取 IP</strong>，或在下载页的<a class="inline" href="../#buy-proxy">获取 IP</a>区域咨询购买。也可以继续使用你自己的代理，不受任何限制。</p>
+          <h3>5. 加密备份与导入</h3>
+          <ol>
+            <li>选中要备份的环境，点<strong>导出备份</strong>，设置一个密码，得到 <code>.lhbak</code> 文件。</li>
+            <li>把备份文件存到 U 盘或非系统盘。</li>
+            <li>重装系统后安装浏览器，打开管理器点<strong>导入备份</strong>，输入密码，可选择作为新环境导入或覆盖同名环境，店铺环境和登录状态就都回来了。</li>
+          </ol>
+          <p class="note">请牢记备份密码，忘记后无法恢复。建议把管理器的数据目录放在非系统盘（例如 D 盘），重装系统时不会被清空。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">常见问题</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>会和电脑上原来的浏览器冲突吗？</h3>
+          <p>不会。四款领航浏览器都有自己独立的安装位置和数据目录，可以和 Chrome、Edge、Firefox 同时使用。</p>
+          <h3>我的店铺数据存在哪里？</h3>
+          <p>只存在你自己的电脑上。电商多店铺浏览器没有云端后台，不上传账号、Cookie 和经营数据，所以不存在经营数据和爆款从云端泄露的风险。</p>
+        </div>
+        <div class="card">
+          <h3>为什么提示"未知发布者"？</h3>
+          <p>安装程序暂未做数字签名，Windows 会提示一次。核对下载页公布的 SHA-256 校验值一致后，可以放心运行。</p>
+          <h3>浏览器会自动更新吗？</h3>
+          <p>不会，也不会在后台下载任何程序。需要更新时，到下载页下载新版本覆盖安装即可。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">联系领航Ai Bot</h2>
+      <address>
+        <dl>
+          <div><dt>统一客服邮箱</dt><dd><a href="mailto:delivery@linghang.world">delivery@linghang.world</a></dd></div>
+          <div><dt>台湾办公室 · LINE</dt><dd>H680H</dd></div>
+          <div><dt>英国办公室 · WhatsApp</dt><dd>+44 7882 782863</dd></div>
+          <div><dt>美国办公室 · Telegram</dt><dd>+1 680 800 9188</dd></div>
+        </dl>
+      </address>
+    </section>
+  </main>
+  <footer><a href="../">返回下载页</a></footer>
+</body>
+</html>

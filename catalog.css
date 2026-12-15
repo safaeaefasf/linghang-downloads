@@ -316,3 +316,7 @@ footer{border-top:1px solid var(--border);padding:24px 0 36px}
   .browser-pair .portable{padding-inline:10px;gap:5px;font-size:14px}
   .browser-pair .portable span{font-size:12px}
 }
+
+/* 浏览器分区说明后的"使用说明"链接 */
+.note-link{color:var(--blue);white-space:nowrap;font-weight:600}
+.note-link:hover{text-decoration:underline}
