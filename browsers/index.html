@@ -38,6 +38,7 @@
     tbody th{color:var(--ink);font-weight:650}
     td{color:var(--muted)}
     .yes{color:var(--android);font-weight:700}
+    tr.group th{background:var(--wash);color:var(--blue);font-size:14px;font-weight:750;padding:9px 14px}
     .no{color:var(--fine);opacity:.75}
     .soon{color:var(--accent);font-weight:650}
     .card{background:var(--sheet);border:1px solid var(--border);border-radius:19px;box-shadow:var(--shadow);padding:clamp(18px,1.9vw,28px)}
@@ -85,24 +86,43 @@
             </tr>
           </thead>
           <tbody>
+            <tr class="group"><th colspan="5" scope="rowgroup">基本信息</th></tr>
             <tr><th scope="row">内核</th><td>Firefox</td><td>Chromium</td><td>Chromium</td><td>Firefox</td></tr>
             <tr><th scope="row">当前状态</th><td><span class="yes">已发布</span> 162.0</td><td><span class="yes">已发布</span> 159.0.8154.58</td><td><span class="soon">开发中</span></td><td><span class="yes">已发布</span> 162.0</td></tr>
             <tr><th scope="row">系统</th><td>Windows 10 / 11，64 位</td><td>Windows 10 / 11，64 位</td><td>Windows 10 / 11，64 位</td><td>Windows 10 / 11，64 位</td></tr>
             <tr><th scope="row">界面语言</th><td>默认简体中文，可切换英文</td><td>默认简体中文，可切换 80 多种语言</td><td>默认简体中文</td><td>默认简体中文，可切换英文</td></tr>
+            <tr><th scope="row">安装方式</th><td><span class="yes">✓</span> 安装版 + 绿色免安装版 ZIP</td><td>安装版</td><td>发布时公布</td><td><span class="yes">✓</span> 绿色免安装版 ZIP，内含领航多店铺管理器</td></tr>
             <tr><th scope="row">无广告、无弹窗、不收集隐私</th><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
             <tr><th scope="row">云端后台</th><td>没有，数据只在本机</td><td>没有，数据只在本机</td><td>没有，账号和经营数据只在本机</td><td>没有，账号和经营数据只在本机</td></tr>
             <tr><th scope="row">内置领航 VPN</th><td><span class="no">—</span></td><td><span class="soon">即将内置</span></td><td><span class="no">—</span>（每个店铺用自己的 IP）</td><td><span class="no">—</span>（每个店铺用自己的 IP）</td></tr>
-            <tr><th scope="row">多店铺环境隔离</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 每个店铺一个独立数据目录</td><td><span class="yes">✓</span> 每个店铺一个独立数据目录</td></tr>
-            <tr><th scope="row">各店铺独立登录状态、Cookie</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 切换店铺不用重新登录</td><td><span class="yes">✓</span> 切换店铺不用重新登录</td></tr>
-            <tr><th scope="row">每个店铺独立 IP</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 可选，不买 IP 也能用</td><td><span class="yes">✓</span> 可选，不买 IP 也能用</td></tr>
-            <tr><th scope="row">时区、语言跟随 IP</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><th scope="row">WebRTC 防泄露</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><th scope="row">点选指纹</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 平台、CPU 核数、屏幕分辨率</td><td><span class="yes">✓</span> 平台、CPU 核数、屏幕分辨率</td></tr>
-            <tr><th scope="row">批量导入代理</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span></td><td><span class="yes">✓</span></td></tr>
-            <tr><th scope="row">加密备份与导入</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 重装系统不用重新部署</td><td><span class="yes">✓</span> 重装系统不用重新部署</td></tr>
-            <tr><th scope="row">免安装版</th><td><span class="yes">✓ 有</span>：绿色免安装版 ZIP，解压即用，不写入系统，可放在 U 盘随身携带</td><td><span class="no">—</span> 只有安装版</td><td>发布时公布</td><td><span class="yes">✓ 有</span>：绿色免安装版 ZIP，解压即用，内含领航多店铺管理器</td></tr>
+            <tr class="group"><th colspan="5" scope="rowgroup">多店铺环境隔离</th></tr>
+            <tr><th scope="row">数据目录</th><td>一个，在系统默认位置</td><td>一个，在系统默认位置</td><td><span class="yes">✓</span> 每个店铺一个独立数据目录，可放在非系统盘</td><td><span class="yes">✓</span> 每个店铺一个独立数据目录，可放在非系统盘</td></tr>
+            <tr><th scope="row">登录状态、Cookie</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 每个店铺独立，互不相通；切换店铺不用重新登录</td><td><span class="yes">✓</span> 每个店铺独立，互不相通；切换店铺不用重新登录</td></tr>
+            <tr><th scope="row">书签、保存的密码</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 每个店铺独立，互不相通</td><td><span class="yes">✓</span> 每个店铺独立，互不相通</td></tr>
+            <tr><th scope="row">扩展</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 每个店铺单独安装，互不影响</td><td><span class="yes">✓</span> 每个店铺单独安装，互不影响</td></tr>
+            <tr><th scope="row">浏览记录、缓存</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 每个店铺独立，互不相通</td><td><span class="yes">✓</span> 每个店铺独立，互不相通</td></tr>
+            <tr><th scope="row">多个店铺同时打开</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 各自一个窗口，互不干扰</td><td><span class="yes">✓</span> 各自一个窗口，互不干扰</td></tr>
+            <tr class="group"><th colspan="5" scope="rowgroup">IP 与地区</th></tr>
+            <tr><th scope="row">每个店铺独立 IP</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> HTTP / SOCKS5，可带账号密码；不买 IP 也能用</td><td><span class="yes">✓</span> HTTP / SOCKS5，可带账号密码；不买 IP 也能用</td></tr>
+            <tr><th scope="row">时区跟随 IP</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 按 IP 所在地自动设置，也可手动指定</td><td><span class="yes">✓</span> 按 IP 所在地自动设置，也可手动指定</td></tr>
+            <tr><th scope="row">网页语言跟随 IP</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 例如美国 IP 为英语、日本 IP 为日语</td><td><span class="yes">✓</span> 例如美国 IP 为英语、日本 IP 为日语</td></tr>
+            <tr><th scope="row">WebRTC 防泄露</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 网页看不到本机真实 IP 和局域网 IP</td><td><span class="yes">✓</span> 网页看不到本机真实 IP 和局域网 IP</td></tr>
+            <tr><th scope="row">启动前检查代理</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 代理不通时不打开浏览器，避免暴露真实 IP</td><td><span class="yes">✓</span> 代理不通时不打开浏览器，避免暴露真实 IP</td></tr>
+            <tr class="group"><th colspan="5" scope="rowgroup">指纹（点选或用预设）</th></tr>
+            <tr><th scope="row">操作系统平台</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> Windows 10 / Windows 11</td><td><span class="yes">✓</span> Windows 10 / Windows 11</td></tr>
+            <tr><th scope="row">CPU 核数</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 可选，不超过本机核数</td><td><span class="yes">✓</span> 可选，不超过本机核数</td></tr>
+            <tr><th scope="row">内存</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 可选</td><td><span class="no">—</span>（Firefox 没有这项，网页读不到）</td></tr>
+            <tr><th scope="row">屏幕分辨率</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 常见分辨率可选，任务栏高度随系统</td><td><span class="yes">✓</span> 常见分辨率可选，任务栏高度随系统</td></tr>
+            <tr><th scope="row">指纹预设</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 一键选用常见电脑配置</td><td><span class="yes">✓</span> 一键选用常见电脑配置</td></tr>
+            <tr class="group"><th colspan="5" scope="rowgroup">管理功能（领航多店铺管理器）</th></tr>
+            <tr><th scope="row">新建、重命名店铺环境</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 名称可用中文</td><td><span class="yes">✓</span> 名称可用中文</td></tr>
+            <tr><th scope="row">批量导入代理</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 粘贴或从 .txt 导入，每个代理自动建一个环境；支持"名称|代理"写法，可从 Excel 复制</td><td><span class="yes">✓</span> 粘贴或从 .txt 导入，每个代理自动建一个环境；支持"名称|代理"写法，可从 Excel 复制</td></tr>
+            <tr><th scope="row">获取 IP</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 一键打开购买页面</td><td><span class="yes">✓</span> 一键打开购买页面</td></tr>
+            <tr><th scope="row">加密备份与导入</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> AES-256 加密；重装系统后导入即恢复全部店铺和登录状态</td><td><span class="yes">✓</span> AES-256 加密；重装系统后导入即恢复全部店铺和登录状态</td></tr>
+            <tr><th scope="row">全部关闭</th><td><span class="no">—</span></td><td><span class="no">—</span></td><td><span class="yes">✓</span> 一键关闭所有店铺窗口</td><td><span class="yes">✓</span> 一键关闭所有店铺窗口</td></tr>
+            <tr class="group"><th colspan="5" scope="rowgroup">其他</th></tr>
             <tr><th scope="row">自动更新</th><td colspan="4">不自动更新，也不会在后台联网下载程序。新版本发布在下载页，覆盖安装即可，书签、密码等数据保留。</td></tr>
-            <tr><th scope="row">与已安装的浏览器</th><td colspan="4">各自独立，可以和已安装的 Chrome、Edge、Firefox 同时使用，互不影响，也不共用数据。</td></tr>
+            <tr><th scope="row">与已安装的浏览器</th><td colspan="4">各自独立，可以和已安装的 Chrome、Edge、Firefox 以及其他领航浏览器同时使用，互不影响，也不共用数据。</td></tr>
           </tbody>
         </table>
       </div>
