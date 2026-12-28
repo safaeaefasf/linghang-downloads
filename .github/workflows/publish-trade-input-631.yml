@@ -1,0 +1,44 @@
+name: Publish verified Trade Input APK
+on:
+  push:
+    branches: ['publish/input-6.31plus-51-*']
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      APK: TradeInputMethod-v6.31plus.apk
+      TAG: trade-input-6.31plus-51
+    steps:
+      - name: Fetch signed APK from the private build
+        env:
+          TRANSFER_URL: ${{ secrets.LH_INPUT_TRANSFER_631_51 }}
+        run: |
+          set -euo pipefail
+          curl --fail --silent --show-error --proto '=https' --max-time 180 "$TRANSFER_URL" -o signed.zip
+          unzip -p signed.zip "$APK" > "$APK"
+          echo '0b63a76442baa8aa89f195d7720349987d37d544c72feb9fc3d7e5dd4ffcc2ef  TradeInputMethod-v6.31plus.apk' > SHA256SUMS.txt
+          sha256sum -c SHA256SUMS.txt
+          test "$(stat -c %s "$APK")" -eq 121552848
+      - name: Check package and certificate
+        run: |
+          set -euo pipefail
+          tools="$ANDROID_HOME/build-tools/35.0.0"
+          "$tools/aapt" dump badging "$APK" > badging.txt
+          grep -F "package: name='com.local.whatsbridge' versionCode='51' versionName='6.31plus'" badging.txt
+          if grep -q application-debuggable badging.txt; then exit 1; fi
+          "$tools/apksigner" verify --print-certs "$APK" > cert.txt
+          grep -Fx 'Signer #1 certificate SHA-256 digest: 27c4de2eee535d9d75ca808d5d88ae2564c2e07c30fa5a292551305640cffebb' cert.txt
+      - name: Release installer and redownload the public file
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          gh release create "$TAG" "$APK" SHA256SUMS.txt --target main --title '领航·外贸输入法 V6.31plus（51）' --notes 'Android 8.0 及以上。优化九键和中文 26 键的首次输入反馈，更新键盘外观和候选栏。' --latest=false
+          mkdir verify
+          curl -fsSL --retry 3 --retry-all-errors --proto '=https' --proto-redir '=https' "https://github.com/$GH_REPO/releases/download/$TAG/$APK" -o "verify/$APK"
+          cmp "$APK" "verify/$APK"
+          sha256sum "verify/$APK"
